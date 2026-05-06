@@ -5,7 +5,7 @@
 	<key>beforeRunningCommand</key>
 	<string>nop</string>
 	<key>command</key>
-	<string>#!/usr/bin/env ruby18
+	<string>#!/usr/bin/env ruby
 
 textarray = STDIN.readlines
 currentline = ENV['TM_LINE_NUMBER'].to_i
@@ -42,7 +42,8 @@ end
 	<key>input</key>
 	<string>document</string>
 	<key>keyEquivalent</key>
-	<string></string>
+	<string>
+</string>
 	<key>name</key>
 	<string>Enter in Brackets or Parens Scope</string>
 	<key>output</key>
